@@ -1,3 +1,3 @@
-Welcome to the Linux wiki!
+Welcome to the OS wiki!
 
 Linux or Unix, Mac OS command etc..
