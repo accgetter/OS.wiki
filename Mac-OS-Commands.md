@@ -1,5 +1,3 @@
-
-
 # du
 > OS X El Captain  
 > Version 10.11.6 (15G31)
