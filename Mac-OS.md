@@ -9,5 +9,5 @@ $ man du
 * find big size files by command.
 ```
 $ cd 'dir you want to know each file size follow'
-$ du -sh
+$ du -sh | grep G
 ``` 
