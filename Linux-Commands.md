@@ -13,15 +13,10 @@ $ man tar
 * first
 
     ```
-    $ cd 'dir you want to know each file size follow'
+    $ cd 'dir where there is file you want to compress'
     ``` 
 * display dir and size more than Gbyte
 
     ```
-    $ du -sh | grep G
-    ``` 
-* display file and size more than Gbyte
-
-    ```
-    $ du -ah | grep '^[0-9.]*G'
+    $ tar cvzf xxxxx.sql.tar.gz xxxxxx.sql
     ``` 
