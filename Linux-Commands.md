@@ -15,8 +15,17 @@ $ man tar
     ```
     $ cd 'dir where there is file you want to compress'
     ``` 
-* display dir and size more than Gbyte
+* Compress specific file
 
     ```
     $ tar cvzf xxxxx.sql.tar.gz xxxxxx.sql
     ``` 
+
+* options 
+```
+-c, --create               create a new archive
+-v, --verbose              verbosely list files processed
+-f, --file=ARCHIVE         use archive file or device ARCHIVE
+-z, --gzip, --gunzip, --ungzip   filter the archive through gzip
+```
+
