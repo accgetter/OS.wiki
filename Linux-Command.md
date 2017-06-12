@@ -1,0 +1,1 @@
+Linux version 2.6.32-642.3.1.el6.centos.plus.x86_64 (mockbuild@worker1.bsys.centos.org) (gcc version 4.4.7 20120313 (Red Hat 4.4.7-16) (GCC) ) #1 SMP Tue Jul 12 18:28:07 UTC 2016
