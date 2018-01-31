@@ -20,7 +20,7 @@ $ man tar
     ```
     $ tar cvzf xxxxx.sql.tar.gz xxxxxx.sql
     ``` 
-$ extract compressed file
+* extract compressed file
     ```
     $ tar zxvf xxxxx.sql.tar.gz
     ``` 
