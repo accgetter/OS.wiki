@@ -8,6 +8,8 @@ $ cat /proc/version
 $ sendfile --help
 $ man sendfile
 ```
+relation: 
+https://qiita.com/toshihirock/items/78286fccf07dbe6df38f
 
 
 # tar
