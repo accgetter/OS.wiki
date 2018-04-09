@@ -1,3 +1,17 @@
+# sendfile
+manipulate tape archives
+
+> Linux version 2.6.32-696.13.2.el6.x86_64 (mockbuild@c1bl.rdu2.centos.org) (gcc version 4.4.7 20120313 (Red Hat 4.4.7-18) (GCC) ) #1 SMP Thu Oct 5 21:22:16 UTC 2017
+```
+$ cat /proc/version
+```
+
+```
+$ sendfile --help
+$ man sendfile
+```
+
+
 # tar
 manipulate tape archives  
 
