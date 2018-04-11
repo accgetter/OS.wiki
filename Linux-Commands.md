@@ -1,3 +1,10 @@
+# find
+## Example; 
+### display top directory name list that update date is between "2018-04-07 00:00:00" and "2018-04-12 00:00:00"
+```
+find . -maxdepth 1 -type d -newermt "2018-04-07 00:00:00" -and ! -newermt "2018-04-12 00:00:00" -ls -t
+```
+
 # sendfile
 ```
 $ cat /proc/version
